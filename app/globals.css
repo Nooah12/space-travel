@@ -16,10 +16,6 @@
   flex-grow: 1;
 }
 
-.typography-column {
-  flex-basis: 100%;
-}
-
 
 /* ------------------- */
 /* Custom properties   */
@@ -136,6 +132,17 @@ select {
 .grid {
     display: grid;
     gap: var(--gap, 1rem);
+}
+
+/* 
+> - direct children only (not nested descendants)
+* - any element type
+:where() - zero-specificity wrapper (doesn't increase CSS specificity)
+:not(:first-child) - excludes the first child element */
+
+.flow > *:where(:not(:first-child)) { 
+  margin-top: var(--flow-space, 1rem);
+  outline: 1px solid red;
 }
 
 .container {
