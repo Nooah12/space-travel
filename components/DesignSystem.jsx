@@ -77,7 +77,7 @@ const DesignSystem = () => {
         </div>
       </section>
 
-      <section class="flow" id="interactive-elements">
+      <section className="flow" id="interactive-elements">
                 <h2 className="numbered-title"><span>03</span> Interactive elements</h2>
                 
                 {/* <!-- navigation --> */}
