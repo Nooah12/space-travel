@@ -65,11 +65,42 @@ const DesignSystem = () => {
             </div>
             <div> 
               <p className="text-accent">Body Text</p>
-              <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet vel, dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin laoreet viverra, tortor libero sodales leo, eget blandit nunc tortor eu nibh. Nullam mollis. Ut justo. Suspendisse potenti.Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet vel, dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin laoreet viverra, tortor libero sodales leo, eget blandit nunc tortor eu nibh. Nullam mollis. Ut justo. Suspendisse potenti.Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet vel, dapibus id, mattis vel, nisi. </p>
+              <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. 
+                In nisi neque, aliquet vel, dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin laoreet viverra, tortor
+                 libero sodales leo, eget blandit nunc tortor eu nibh. Nullam mollis. Ut justo. Suspendisse potenti.Lorem ipsum dolor
+                  sit amet, consectetuer adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, 
+                  aliquet vel, dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin laoreet viverra, tortor libero sodales leo, 
+                  eget blandit nunc tortor eu nibh. Nullam mollis. Ut justo. Suspendisse potenti.Lorem ipsum dolor sit amet, consectetuer 
+                  adipiscing elit. Phasellus hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet vel, dapibus id, mattis vel, nisi. </p>
             </div> 
           </div>
         </div>
       </section>
+
+      <section class="flow" id="interactive-elements">
+                <h2 className="numbered-title"><span>03</span> Interactive elements</h2>
+                
+                {/* <!-- navigation --> */}
+                <div></div>
+                
+                <div className="flex">
+                    <div className="mt-[5rem]">
+                       {/*  <!-- explore button --> */}
+                       <a href="#" className="large-button uppercase ff-serif fs-600 bg-white text-dark ">Explore</a>
+                    </div>
+                    
+                    <div className="mb-[50vh]">
+                       {/*  <!-- Tabs --> */}
+                        
+                        
+                       {/*  <!-- Dots --> */}
+                        
+                        
+                        {/* <!-- Numbers --> */}
+                    </div>
+                </div>
+                
+            </section>
     </div>
   )
 }
