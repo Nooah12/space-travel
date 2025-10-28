@@ -5,7 +5,7 @@ const DesignSystem = () => {
       
       <section id="colors" className="design-section">
         <h2 className="numbered-title"><span>01</span> colors</h2>
-        <div className="flex">
+        <div className="flex gap-4">
           <div className="flex-grow">
             <div className="color-box bg-dark text-white ff-serif fs-500">#0B0D17</div>
               <p><span className="text-accent">RGB</span> 11, 13, 23</p>
@@ -26,7 +26,7 @@ const DesignSystem = () => {
       
       <section id="typography" className="design-section">
         <h2 className="numbered-title"><span>02 </span>Typography</h2>
-        <div className="flex">
+        <div className="flex gap-4">
           <div className="flow basis-full" style={{"--flow-space": "4rem"}}>
             <div> 
               <p className="text-accent">Heading 1 - Bellefair Regular - 150px</p>
@@ -81,7 +81,15 @@ const DesignSystem = () => {
                 <h2 className="numbered-title"><span>03</span> Interactive elements</h2>
                 
                 {/* <!-- navigation --> */}
-                <div></div>
+                <div>
+                    <nav>
+                        <ul className="primary-navigation underline-indicators flex">
+                            <li className="active"><a className="uppercase text-white letter-spacing-2 " href="#"><span>01</span>Active</a></li>
+                            <li><a className="uppercase text-white letter-spacing-2 " href="#"><span>02</span>Hovered</a></li>
+                            <li><a className="uppercase text-white letter-spacing-2 " href="#"><span>03</span>Idle</a></li>
+                        </ul>
+                    </nav>
+                </div>
                 
                 <div className="flex">
                     <div className="mt-[5rem]">
@@ -91,7 +99,11 @@ const DesignSystem = () => {
                     
                     <div className="mb-[50vh]">
                        {/*  <!-- Tabs --> */}
-                        
+                        <div className="tab-list underline-indicators flex gap-4">
+                            <button aria-selected="true" className="uppercase text-accent letter-spacing-2 ff-sans-cond bg-dark">Moon</button>
+                            <button aria-selected="false" className="uppercase text-accent letter-spacing-2 ff-sans-cond bg-dark">Mars</button>
+                            <button aria-selected="false" className="uppercase text-accent letter-spacing-2 ff-sans-cond bg-dark">Europa</button>
+                        </div>
                         
                        {/*  <!-- Dots --> */}
                         
