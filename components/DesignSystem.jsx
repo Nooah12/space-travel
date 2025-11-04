@@ -97,7 +97,7 @@ const DesignSystem = () => {
                        <a href="#" className="large-button uppercase ff-serif fs-600 bg-white text-dark ">Explore</a>
                     </div>
                     
-                    <div className="mb-[50vh]">
+                    <div className="flow mb-[50vh]" style={{"--flow-space": "4rem"}}>
                        {/*  <!-- Tabs --> */}
                         <div className="tab-list underline-indicators flex gap-4">
                             <button aria-selected="true" className="uppercase text-accent letter-spacing-2 ff-sans-cond bg-dark">Moon</button>
@@ -106,9 +106,14 @@ const DesignSystem = () => {
                         </div>
                         
                        {/*  <!-- Dots --> */}
-                        
+                         <div className="dot-indicators flex gap-4">
+                            <button aria-selected="true"></button>
+                            <button aria-selected="false"></button>
+                            <button aria-selected="false"></button>
+                        </div>
                         
                         {/* <!-- Numbers --> */}
+                        
                     </div>
                 </div>
                 
